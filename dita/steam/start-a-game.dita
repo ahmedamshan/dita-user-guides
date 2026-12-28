@@ -14,7 +14,7 @@
   <taskbody>
     <prereq>
       <ul>
-        <li>Sign in to your Steam account.</li>
+        <li><p conref="../shared/reuse.dita#reuse/steam-sign-in"/></li>
         <li>Make sure that you own at least one game.</li>
       </ul>
     </prereq>
