@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="about-works-cited">
+  <title>About Works Cited pages</title>
+  <shortdesc>A Works Cited page lists the sources that you refer to in a paper. MLA style places it at the end of the document.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>Works Cited page</indexterm>
+        <indexterm>MLA style</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>Microsoft Word can create the page for you. You add the details of each source once, and Word uses them for the citations in your text and for the Works Cited list.</p>
+    <section id="process">
+      <title>How the process works</title>
+      <ol>
+        <li>Set the citation style to MLA.</li>
+        <li>Add your sources while you write, or add them all at once.</li>
+        <li>Insert the Works Cited list.</li>
+        <li>Update the list when your sources change.</li>
+      </ol>
+    </section>
+  </conbody>
+</concept>

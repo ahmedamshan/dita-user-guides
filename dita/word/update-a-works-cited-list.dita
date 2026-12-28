@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="update-a-works-cited-list">
+  <title>Update a Works Cited list</title>
+  <shortdesc>Refresh the Works Cited list in Word after you add, change, or remove a source.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>Works Cited page, updating</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Select the Works Cited list in your document.</cmd>
+      </step>
+      <step>
+        <cmd>Above the list, select <uicontrol>Update Citations and Bibliography</uicontrol>.</cmd>
+        <info>
+          <p>This example shows a list in a document that has no sources yet.</p>
+          <image href="images/update-citations.png" placement="break" width="5.80in">
+            <alt>Update Citations and Bibliography command above a Works Cited list with no sources</alt>
+          </image>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>The list shows the current sources in your document.</p>
+    </result>
+  </taskbody>
+</task>

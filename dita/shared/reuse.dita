@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<!-- Text that several topics share. Topics pull it in with conref, so it's edited only here. -->
+<topic id="reuse">
+  <title>Reusable text</title>
+  <shortdesc>Text that several topics share, such as requirements. This topic isn't published on its own.</shortdesc>
+  <body>
+    <p id="steam-sign-in">Sign in to your Steam account.</p>
+    <p id="sketch-open">In Sketch, open the project that you want to change.</p>
+    <p id="word-mla">In your Word document, set the citation style to MLA.</p>
+  </body>
+</topic>

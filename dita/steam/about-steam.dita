@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="about-steam">
+  <title>About Steam</title>
+  <shortdesc>Steam is an online platform where you can buy, play, and discuss games. Your games are tied to your account, not to one computer.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>Steam</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>With a Steam account, you can:</p>
+    <ul>
+      <li>Buy games, and keep them in one library.</li>
+      <li>Play your games on any computer where you sign in to Steam.</li>
+      <li>Discuss games with other players.</li>
+    </ul>
+    <section id="friends">
+      <title>Friends</title>
+      <p>You can add other Steam users as friends. You can then see when they're online and what they're playing, send them messages, and buy games for them as gifts.</p>
+    </section>
+    <section id="wishlist">
+      <title>Wishlist</title>
+      <p>Your wishlist keeps track of games that you're interested in but aren't ready to buy.</p>
+    </section>
+  </conbody>
+</concept>

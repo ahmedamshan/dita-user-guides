@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="start-a-game">
+  <title>Start a game on Steam</title>
+  <shortdesc>Open your Steam library, and start a game that you own.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>games, starting</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <ul>
+        <li>Sign in to your Steam account.</li>
+        <li>Make sure that you own at least one game.</li>
+      </ul>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Select <uicontrol>Library</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>In the list on the left, select the game.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Play</uicontrol>.</cmd>
+        <info>
+          <image href="images/start-a-game.png" placement="break" width="5.80in">
+            <alt>Steam library with three numbered arrows: the Library tab, a selected game in the list, and the Play button</alt>
+          </image>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>The game starts.</p>
+    </result>
+  </taskbody>
+</task>

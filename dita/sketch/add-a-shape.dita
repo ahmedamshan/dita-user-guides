@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="add-a-shape">
+  <title>Add a shape to a design</title>
+  <shortdesc>Draw a shape, such as a triangle, in your Sketch design, and then change its fill and border.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>shapes, adding</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/sketch-open"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Select <menucascade><uicontrol>Insert</uicontrol><uicontrol>Shape</uicontrol></menucascade>, and then select a shape.</cmd>
+      </step>
+      <step>
+        <cmd>Drag on the canvas to draw the shape.</cmd>
+      </step>
+      <step>
+        <cmd>In the inspector, change the fill and the border.</cmd>
+        <info>
+          <image href="images/shape-settings.png" placement="break" width="5.80in">
+            <alt>Blue triangle on the canvas, next to its fill and border settings in the inspector</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>To move the shape, drag it to a new position.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>The shape appears on the canvas with the settings that you chose.</p>
+    </result>
+  </taskbody>
+</task>

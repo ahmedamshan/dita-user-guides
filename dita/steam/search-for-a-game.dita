@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="search-for-a-game">
+  <title>Search for a game on Steam</title>
+  <shortdesc>Use the search box in the Steam store to find a game by name.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>games, searching for</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/steam-sign-in"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Open the Steam client.</cmd>
+      </step>
+      <step>
+        <cmd>In the store menu, select the search box.</cmd>
+        <info>
+          <image href="images/store-search.png" placement="break" width="5.80in">
+            <alt>Steam store menu, with the search box highlighted on the right</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>Enter the name of the game.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>If the game is available on Steam, it appears in the results.</p>
+    </result>
+  </taskbody>
+</task>

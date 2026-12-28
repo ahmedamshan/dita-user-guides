@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="insert-a-works-cited-list">
+  <title>Insert a Works Cited list</title>
+  <shortdesc>Have Word create a formatted Works Cited list from the sources in your document.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>Works Cited page, inserting</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <ul>
+        <li>Set the citation style to MLA.</li>
+        <li>Add at least one source. Otherwise, the list says that there are no sources.</li>
+      </ul>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Place the cursor where you want the list.</cmd>
+        <info>
+          <p>In MLA style, the list goes at the end of the document.</p>
+        </info>
+      </step>
+      <step>
+        <cmd>On the <uicontrol>References</uicontrol> tab, select <menucascade><uicontrol>Bibliography</uicontrol><uicontrol>Works Cited</uicontrol></menucascade>.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>Word inserts a Works Cited list in MLA style.</p>
+    </result>
+    <postreq>
+      <p>If you add or change sources later, update the list. Word doesn't do this for you.</p>
+    </postreq>
+  </taskbody>
+</task>

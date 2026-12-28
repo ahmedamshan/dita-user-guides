@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="add-sources-in-bulk">
+  <title>Add several sources at once</title>
+  <shortdesc>Enter all the sources for your paper in Word before you write, and then cite them when you need them.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>sources, adding in bulk</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/word-mla"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>On the <uicontrol>References</uicontrol> tab, select <uicontrol>Manage Sources</uicontrol>.</cmd>
+        <info>
+          <image href="images/source-manager.png" placement="break" width="5.80in">
+            <alt>Source Manager dialog, with the master list, the current list, and the New button</alt>
+          </image>
+        </info>
+        <stepresult>The <wintitle>Source Manager</wintitle> dialog opens.</stepresult>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>New</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>In the <uicontrol>Type of Source</uicontrol> list, select the type.</cmd>
+        <info>
+          <image href="images/type-of-source.png" placement="break" width="3.74in">
+            <alt>Type of Source list, set to Document From Web site</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>Enter the details of the source, and then select <uicontrol>OK</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>Repeat steps 2 to 4 for each source.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Close</uicontrol>.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>Your sources are saved in the document, and you can cite them as you write.</p>
+    </result>
+  </taskbody>
+</task>

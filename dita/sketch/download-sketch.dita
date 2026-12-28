@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="download-sketch">
+  <title>Download and open Sketch</title>
+  <shortdesc>Download the free 30-day trial of the Sketch app for Mac with the Chrome browser, and open the app.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>Sketch, downloading</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <context>
+      <p>The screenshots show Sketch version 65. The buttons might look different in other versions.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>In Chrome, go to the Sketch home page.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Try for Free</uicontrol>.</cmd>
+        <info>
+          <image href="images/try-for-free.png" placement="break" width="2.88in">
+            <alt>Sign In link and Try for Free button on the Sketch home page</alt>
+          </image>
+        </info>
+        <stepresult>Chrome downloads a <filepath>.zip</filepath> file.</stepresult>
+      </step>
+      <step>
+        <cmd>In the downloads area, open the menu next to the file, and then select <uicontrol>Open</uicontrol>.</cmd>
+        <info>
+          <image href="images/open-the-download.png" placement="break" width="5.80in">
+            <alt>Downloaded Sketch zip file in Chrome, with Open selected in its menu</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>In your <filepath>Downloads</filepath> folder, open the Sketch app.</cmd>
+        <info>
+          <p>If macOS asks you to confirm, select <uicontrol>Open</uicontrol>.</p>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>Sketch opens and shows the <wintitle>Documents</wintitle> window.</p>
+    </result>
+  </taskbody>
+</task>

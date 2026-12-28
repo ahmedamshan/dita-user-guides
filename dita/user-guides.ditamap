@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<!-- Combines the three guides into one website. Each guide's own map builds its PDF. -->
+<map>
+  <title>End-user guides</title>
+  <mapref href="steam-guide.ditamap"/>
+  <mapref href="sketch-guide.ditamap"/>
+  <mapref href="works-cited-guide.ditamap"/>
+</map>

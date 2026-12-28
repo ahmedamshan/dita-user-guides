@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="sketch-window">
+  <title>The Sketch window</title>
+  <shortdesc>The main areas of the Sketch window, and what you use each one for.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>Sketch window</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <refbody>
+    <section id="areas">
+      <image href="images/sketch-window.png" placement="break" width="5.80in">
+        <alt>Sketch window with labels for the toolbar, components list, layer search, canvas, and inspector</alt>
+      </image>
+      <simpletable frame="all" relcolwidth="1* 2*">
+        <sthead>
+          <stentry>Area</stentry>
+          <stentry>What you use it for</stentry>
+        </sthead>
+        <strow>
+          <stentry>Canvas</stentry>
+          <stentry>Create your designs. The canvas can hold an unlimited number of artboards.</stentry>
+        </strow>
+        <strow>
+          <stentry>Layers</stentry>
+          <stentry>View and search the layers in your document.</stentry>
+        </strow>
+        <strow>
+          <stentry>Toolbar</stentry>
+          <stentry>Get to the most common actions quickly.</stentry>
+        </strow>
+        <strow>
+          <stentry>Inspector</stentry>
+          <stentry>View and change the properties of the selected object, such as its fill and shadow.</stentry>
+        </strow>
+        <strow>
+          <stentry>Components list</stentry>
+          <stentry>View all the symbols, text styles, and layer styles in your document.</stentry>
+        </strow>
+      </simpletable>
+    </section>
+  </refbody>
+</reference>

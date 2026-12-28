@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="add-a-game-to-your-wishlist">
+  <title>Add a game to your wishlist</title>
+  <shortdesc>Save a game that you're interested in, so that you can find it again when you're ready to buy.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>wishlist, adding games to</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/steam-sign-in"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Search for the game, and then select it.</cmd>
+        <stepresult>The game's page opens.</stepresult>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Add to your wishlist</uicontrol>.</cmd>
+        <info>
+          <image href="images/add-to-wishlist.png" placement="break" width="5.80in">
+            <alt>Game page buttons: Add to your wishlist, Follow, and Ignore</alt>
+          </image>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>The button changes to <uicontrol>On Wishlist</uicontrol>, and the game is on your wishlist.</p>
+      <image href="images/on-wishlist.png" placement="break" width="4.50in">
+        <alt>On Wishlist button with a check mark, and the message Item added to your wishlist</alt>
+      </image>
+    </result>
+  </taskbody>
+</task>

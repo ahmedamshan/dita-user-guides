@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="set-the-citation-style">
+  <title>Set the citation style to MLA</title>
+  <shortdesc>Choose MLA style in Word, so that your citations and your Works Cited list use the right format.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>citation style</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>Open your document in Word.</cmd>
+      </step>
+      <step>
+        <cmd>Select the <uicontrol>References</uicontrol> tab.</cmd>
+        <info>
+          <image href="images/references-tab.png" placement="break" width="5.80in">
+            <alt>Word ribbon with the References tab selected</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>In the <uicontrol>Citations &amp; Bibliography</uicontrol> group, open the <uicontrol>Style</uicontrol> list, and then select <uicontrol>MLA</uicontrol>.</cmd>
+        <info>
+          <image href="images/mla-style.png" placement="break" width="2.47in">
+            <alt>Citations &amp; Bibliography group, with the style set to MLA</alt>
+          </image>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>Word uses MLA style for the citations and the Works Cited list in this document.</p>
+    </result>
+  </taskbody>
+</task>

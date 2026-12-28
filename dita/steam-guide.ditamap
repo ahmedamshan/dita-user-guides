@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+  <title>Getting started with Steam</title>
+  <topicref href="steam/about-steam.dita" type="concept">
+    <topicref href="steam/add-a-friend.dita" type="task"/>
+    <topicref href="steam/search-for-a-game.dita" type="task"/>
+    <topicref href="steam/add-a-game-to-your-wishlist.dita" type="task"/>
+    <topicref href="steam/buy-a-game.dita" type="task"/>
+    <topicref href="steam/start-a-game.dita" type="task"/>
+  </topicref>
+  <reltable>
+    <relrow>
+      <relcell><topicref href="steam/add-a-game-to-your-wishlist.dita"/><topicref href="steam/buy-a-game.dita"/></relcell>
+      <relcell><topicref href="steam/search-for-a-game.dita"/></relcell>
+    </relrow>
+    <relrow>
+      <relcell><topicref href="steam/buy-a-game.dita"/></relcell>
+      <relcell><topicref href="steam/start-a-game.dita"/></relcell>
+    </relrow>
+  </reltable>
+  <topicref href="shared/reuse.dita" type="topic" processing-role="resource-only"/>
+</map>

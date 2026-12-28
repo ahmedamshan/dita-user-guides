@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="about-sketch">
+  <title>About Sketch</title>
+  <shortdesc>Sketch is a vector graphics editor for macOS. Designers use it to create user interfaces for apps and websites.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>Sketch</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <conbody>
+    <section id="canvas-and-artboards">
+      <title>Canvas and artboards</title>
+      <p>You create your designs on the canvas. You can work directly on the canvas, or add artboards to it. The canvas can hold an unlimited number of artboards.</p>
+    </section>
+    <section id="plugins">
+      <title>Plugins</title>
+      <p>You can add features to Sketch with plugins from other developers.</p>
+    </section>
+  </conbody>
+</concept>

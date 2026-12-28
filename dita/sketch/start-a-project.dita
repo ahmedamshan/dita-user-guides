@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="start-a-project">
+  <title>Start a project in Sketch</title>
+  <shortdesc>Create a Sketch document from scratch, or start with a template.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>projects, starting</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>In the sidebar of the <wintitle>Documents</wintitle> window, choose how to start:</cmd>
+        <choices>
+          <choice>To start from scratch, select <uicontrol>Recent Documents</uicontrol>.</choice>
+          <choice>To start with a ready-made layout, select <uicontrol>Templates</uicontrol>.</choice>
+        </choices>
+      </step>
+      <step>
+        <cmd>Open <uicontrol>New Document</uicontrol>, or open the template that you want.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>The new document opens, and you can start your design.</p>
+    </result>
+  </taskbody>
+</task>

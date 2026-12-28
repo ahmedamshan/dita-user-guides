@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+  <title>Getting started with Sketch</title>
+  <topicref href="sketch/about-sketch.dita" type="concept">
+    <topicref href="sketch/download-sketch.dita" type="task"/>
+    <topicref href="sketch/start-a-project.dita" type="task"/>
+    <topicref href="sketch/sketch-window.dita" type="reference"/>
+    <topicref href="sketch/add-text.dita" type="task"/>
+    <topicref href="sketch/add-a-shape.dita" type="task"/>
+    <topicref href="sketch/draw-a-vector.dita" type="task"/>
+  </topicref>
+  <reltable>
+    <relrow>
+      <relcell><topicref href="sketch/sketch-window.dita"/></relcell>
+      <relcell><topicref href="sketch/add-text.dita"/><topicref href="sketch/add-a-shape.dita"/><topicref href="sketch/draw-a-vector.dita"/></relcell>
+    </relrow>
+    <relrow>
+      <relcell><topicref href="sketch/download-sketch.dita"/></relcell>
+      <relcell><topicref href="sketch/start-a-project.dita"/></relcell>
+    </relrow>
+  </reltable>
+  <topicref href="shared/reuse.dita" type="topic" processing-role="resource-only"/>
+</map>

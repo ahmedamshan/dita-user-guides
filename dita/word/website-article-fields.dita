@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="website-article-fields">
+  <title>Fields for a website article</title>
+  <shortdesc>What to enter in the Create Source dialog in Word when your source is an article on a website.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>sources, website articles</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <refbody>
+    <section id="fields">
+      <p>In the <uicontrol>Type of Source</uicontrol> list, select <uicontrol>Document From Web site</uicontrol>.</p>
+      <image href="images/website-article-fields.png" placement="break" width="5.80in">
+        <alt>Create Source dialog with labels for the article title, website title, and publication date</alt>
+      </image>
+      <simpletable frame="all" relcolwidth="1* 2*">
+        <sthead>
+          <stentry>Field</stentry>
+          <stentry>What to enter</stentry>
+        </sthead>
+        <strow>
+          <stentry><uicontrol>Author</uicontrol></stentry>
+          <stentry>The author of the article</stentry>
+        </strow>
+        <strow>
+          <stentry><uicontrol>Name of Web Page</uicontrol></stentry>
+          <stentry>The title of the article</stentry>
+        </strow>
+        <strow>
+          <stentry><uicontrol>Name of Web Site</uicontrol></stentry>
+          <stentry>The title of the website</stentry>
+        </strow>
+        <strow>
+          <stentry><uicontrol>Year</uicontrol>, <uicontrol>Month</uicontrol>, and <uicontrol>Day</uicontrol></stentry>
+          <stentry>The date when the article was published</stentry>
+        </strow>
+        <strow>
+          <stentry><uicontrol>Year Accessed</uicontrol>, <uicontrol>Month Accessed</uicontrol>, and <uicontrol>Day Accessed</uicontrol></stentry>
+          <stentry>The date when you read the article</stentry>
+        </strow>
+        <strow>
+          <stentry><uicontrol>Medium</uicontrol></stentry>
+          <stentry>The format of the source, such as <userinput>Web</userinput></stentry>
+        </strow>
+      </simpletable>
+    </section>
+  </refbody>
+</reference>

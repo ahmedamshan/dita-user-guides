@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="draw-a-vector">
+  <title>Draw a custom shape with the Vector tool</title>
+  <shortdesc>Connect straight and curved lines, point by point, to draw your own shape in Sketch.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>vectors, drawing</indexterm>
+        <indexterm>shapes, custom</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/sketch-open"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Select <menucascade><uicontrol>Insert</uicontrol><uicontrol>Vector</uicontrol></menucascade>.</cmd>
+      </step>
+      <step>
+        <cmd>On the canvas, select the place for the first point.</cmd>
+      </step>
+      <step>
+        <cmd>Add the next point:</cmd>
+        <choices>
+          <choice>For a straight line, select the place for the next point.</choice>
+          <choice>For a curved line, press at the next point, and drag to adjust the curve.</choice>
+        </choices>
+      </step>
+      <step>
+        <cmd>Continue to add points until the outline is almost complete.</cmd>
+        <info>
+          <image href="images/open-shape.png" placement="break" width="3.51in">
+            <alt>Open outline made of straight and curved lines between points</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>To close the shape, select the first point again.</cmd>
+      </step>
+      <step>
+        <cmd>In the inspector, change the fill and the border.</cmd>
+        <info>
+          <image href="images/closed-shape.png" placement="break" width="5.80in">
+            <alt>Closed shape, next to its fill and border settings in the inspector</alt>
+          </image>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>Your custom shape is on the canvas.</p>
+    </result>
+  </taskbody>
+</task>

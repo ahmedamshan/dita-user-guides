@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="add-text">
+  <title>Add text to a design</title>
+  <shortdesc>Add a text box to your Sketch design, and then change its size, font, and position.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>text, adding</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/sketch-open"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Select <menucascade><uicontrol>Insert</uicontrol><uicontrol>Text</uicontrol></menucascade>.</cmd>
+        <info>
+          <image href="images/insert-text.png" placement="break" width="5.80in">
+            <alt>Insert menu in Sketch, with Text selected</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>On the canvas, select the place where you want the text.</cmd>
+      </step>
+      <step>
+        <cmd>Enter your text.</cmd>
+      </step>
+      <step>
+        <cmd>In the inspector, choose the font, size, and style.</cmd>
+        <info>
+          <image href="images/text-settings.png" placement="break" width="3.21in">
+            <alt>Text section of the inspector, with font, weight, size, spacing, and color settings</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>To move the text, drag it to a new position.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>The text appears on the canvas with the settings that you chose.</p>
+    </result>
+  </taskbody>
+</task>

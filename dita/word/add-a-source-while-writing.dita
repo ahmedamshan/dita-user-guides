@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="add-a-source-while-writing">
+  <title>Add a source while you write</title>
+  <shortdesc>Add a source in Word at the point where you cite it. Word inserts the citation in your text at the same time.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>sources, adding while writing</indexterm>
+        <indexterm>citations, inserting</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/word-mla"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Place the cursor where you want the citation.</cmd>
+      </step>
+      <step>
+        <cmd>On the <uicontrol>References</uicontrol> tab, select <menucascade><uicontrol>Insert Citation</uicontrol><uicontrol>Add New Source</uicontrol></menucascade>.</cmd>
+      </step>
+      <step>
+        <cmd>In the <uicontrol>Type of Source</uicontrol> list, select the type.</cmd>
+      </step>
+      <step>
+        <cmd>Enter the details of the source.</cmd>
+        <info>
+          <image href="images/create-source.png" placement="break" width="5.80in">
+            <alt>Create Source dialog with blank fields for a document from a website</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>OK</uicontrol>.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>Word inserts the citation and saves the source. You can cite it again without entering the details.</p>
+    </result>
+  </taskbody>
+</task>

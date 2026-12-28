@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="buy-a-game">
+  <title>Buy a game on Steam</title>
+  <shortdesc>Buy a game for yourself from the Steam store, and add it to your library.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>games, buying</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/steam-sign-in"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Search for the game, and then select it.</cmd>
+        <stepresult>The game's page opens.</stepresult>
+      </step>
+      <step>
+        <cmd>Scroll down to the price, and then select <uicontrol>Add to Cart</uicontrol>.</cmd>
+        <info>
+          <image href="images/add-to-cart.png" placement="break" width="5.80in">
+            <alt>Purchase box for a game, with the price and the Add to Cart button</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Purchase for myself</uicontrol>.</cmd>
+        <info>
+          <image href="images/purchase-for-myself.png" placement="break" width="5.80in">
+            <alt>Shopping cart with the estimated total, and the Purchase for myself and Purchase as a gift buttons</alt>
+          </image>
+        </info>
+        <stepresult>The payment page opens.</stepresult>
+      </step>
+      <step>
+        <cmd>Select a payment method, and enter your payment details.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Continue</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>Read the terms and conditions, and then select the checkbox to agree to them.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Purchase</uicontrol>.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>Steam thanks you for your purchase, and sends you a confirmation email.</p>
+    </result>
+  </taskbody>
+</task>

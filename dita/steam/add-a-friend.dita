@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="add-a-friend">
+  <title>Add a friend on Steam</title>
+  <shortdesc>Find another Steam user by profile name, and send a friend request.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+      <keywords>
+        <indexterm>friends, adding</indexterm>
+      </keywords>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p conref="../shared/reuse.dita#reuse/steam-sign-in"/>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Open the Steam client.</cmd>
+      </step>
+      <step>
+        <cmd>In the lower-right corner, select <uicontrol>Friends &amp; Chat</uicontrol>.</cmd>
+        <info>
+          <image href="images/friends-and-chat.png" placement="break" width="5.80in">
+            <alt>Bottom bar of the Steam client, with Friends &amp; Chat on the right</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>Select the icon that shows a person and a plus sign.</cmd>
+        <info>
+          <image href="images/add-friend-icon.png" placement="break" width="4.01in">
+            <alt>Friends window, with the icon for adding a friend highlighted in the upper-right corner</alt>
+          </image>
+        </info>
+      </step>
+      <step>
+        <cmd>Enter your friend's profile name, and then press Enter.</cmd>
+        <info>
+          <image href="images/search-for-friend.png" placement="break" width="5.80in">
+            <alt>Search box for a friend's profile name</alt>
+          </image>
+        </info>
+        <stepresult>Steam shows the users with that name.</stepresult>
+      </step>
+      <step>
+        <cmd>Next to your friend, select <uicontrol>Add as Friend</uicontrol>.</cmd>
+        <info>
+          <image href="images/add-as-friend.png" placement="break" width="5.80in">
+            <alt>Search result for a user, with the Add as Friend button highlighted</alt>
+          </image>
+        </info>
+      </step>
+    </steps>
+    <result>
+      <p>Steam sends a friend request. You become friends when the other person accepts it.</p>
+    </result>
+  </taskbody>
+</task>
